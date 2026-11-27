@@ -1,0 +1,49 @@
+name: Bug report
+description: Report something that does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: For questions, see [SUPPORT.md](https://github.com/radek-sprta/introduction-action/blob/HEAD/SUPPORT.md) instead of opening an issue.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: A clear description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+  - type: input
+    id: os
+    attributes:
+      label: OS
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Logs, screenshots or anything else that helps.

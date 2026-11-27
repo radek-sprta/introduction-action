@@ -1,0 +1,88 @@
+# Initially fitted by seamstress on 2026-11-27
+license: gpl-3.0
+copyright_holder: Radek SPRTA
+forge: github
+labels:
+  - name: bug
+    color: crimson
+    description: Unexpected problem or unintended behaviour
+  - name: dependencies
+    color: dark-sea-green
+    description: Dependency updates
+  - name: discussion
+    color: dark-violet
+    description: Needs discussion before work starts
+  - name: documentation
+    color: lavender
+    description: Improvements or additions to documentation
+  - name: duplicate
+    color: gray
+    description: Duplicates another issue or merge request
+  - name: enhancement
+    color: blue-gray
+    description: New feature or request
+  - name: good first issue
+    color: magenta-pink
+    description: Good for first-time contributors
+  - name: help wanted
+    color: green-cyan
+    description: Maintainers want help on this
+  - name: wontfix
+    color: charcoal-grey
+    description: Work won't continue on this
+github:
+  repository:
+    description: Github Action to generate Github profile README using Introduction.
+    default_branch: main
+    topics:
+      - automation
+      - composite-action
+      - github-action
+      - github-actions
+      - github-profile
+      - github-profile-readme
+      - gitlab
+      - profile-readme
+      - readme-generator
+      - readme-template
+    has_pull_requests: true
+    has_issues: true
+    has_wiki: false
+    has_projects: false
+    has_discussions: false
+    allow_merge_commit: false
+    allow_squash_merge: true
+    allow_rebase_merge: true
+    allow_auto_merge: true
+    allow_update_branch: true
+    delete_branch_on_merge: true
+    squash_merge_commit_title: PR_TITLE
+    squash_merge_commit_message: PR_BODY
+    web_commit_signoff_required: false
+
+swatches:
+  selection:
+    - path: SECURITY.md
+      alteration: always
+    - path: CONTRIBUTING.md
+      alteration: always
+    - path: SUPPORT.md
+      alteration: always
+    - path: mise.toml
+      alteration: never
+    - path: .gitignore
+      alteration: always
+    - path: dagger.toml
+      alteration: never
+    - path: LICENSE
+      alteration: first-fit
+    - path: .github/ISSUE_TEMPLATE/bug_report.yml
+      alteration: always
+    - path: .github/ISSUE_TEMPLATE/feature_request.yml
+      alteration: always
+    - path: .github/ISSUE_TEMPLATE/config.yml
+      alteration: first-fit
+    - path: .github/pull_request_template.md
+      alteration: first-fit
+    - path: .github/workflows/seamstress.yml
+      alteration: never

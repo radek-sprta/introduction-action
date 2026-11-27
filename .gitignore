@@ -1,0 +1,6 @@
+# seamstress:fragment:generic:start
+mise.local.toml
+.mise.local.toml
+.env
+.env.*
+# seamstress:fragment:generic:end
